@@ -43,8 +43,8 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_clock_get_monotonic||
 |SYS_vmar_unmap|🚧|
 |SYS_port_create|🚧|
-|SYS_timer_create||
-|SYS_event_create||
+|SYS_timer_create|🚧|
+|SYS_event_create|🚧|
 |SYS_clock_get_new||
 |SYS_vmo_op_range||
 |SYS_thread_start|🚧|
@@ -56,11 +56,11 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_job_set_policy|🚧|
 |SYS_system_get_event||
 |SYS_object_signal_peer||
-|SYS_timer_set||
+|SYS_timer_set|🚧|
 |SYS_task_create_exception_channel||
 |SYS_futex_wait||
 |SYS_futex_wake_single_owner||
-|SYS_eventpair_create||
+|SYS_eventpair_create|🚧|
 |SYS_pc_firmware_tables||
 |SYS_vmo_set_cache_policy||
 |SYS_vmo_create_physical||
