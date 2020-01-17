@@ -42,14 +42,14 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_vmar_protect|🚧|
 |SYS_clock_get_monotonic||
 |SYS_vmar_unmap|🚧|
-|SYS_port_create||
+|SYS_port_create|🚧|
 |SYS_timer_create||
 |SYS_event_create||
 |SYS_clock_get_new||
 |SYS_vmo_op_range||
 |SYS_thread_start|🚧|
-|SYS_port_wait||
-|SYS_object_wait_async||
+|SYS_port_wait|🚧|
+|SYS_object_wait_async|🚧|
 |SYS_handle_close_many|✅|
 |SYS_thread_exit||
 |SYS_job_create|🚧|
