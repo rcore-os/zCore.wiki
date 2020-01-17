@@ -17,7 +17,7 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_vmo_read|✅|
 |SYS_vmo_create|✅|
 |SYS_process_create|✅|
-|SYS_vmar_allocate|🚧|
+|SYS_vmar_allocate|⚠️|
 |SYS_object_get_property||
 |SYS_vmar_map|🚧|
 |SYS_object_set_property||
@@ -26,7 +26,7 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_thread_create|🚧|
 |SYS_task_suspend_token||
 |SYS_process_start|🚧|
-|SYS_object_wait_one||
+|SYS_object_wait_one|🚧|
 |SYS_thread_write_state||
 |SYS_process_exit||
 |SYS_object_get_info||
