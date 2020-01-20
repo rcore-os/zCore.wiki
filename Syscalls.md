@@ -11,7 +11,7 @@ The following syscalls are in order of first called by user programs from `userb
 | ------- | ------ |
 |SYS_channel_read|✅|
 |SYS_handle_close|✅|
-|SYS_debuglog_create|⚠️|
+|SYS_debuglog_create|✅|
 |SYS_handle_duplicate|✅|
 |SYS_debuglog_write|⚠️|
 |SYS_vmo_read|✅|
