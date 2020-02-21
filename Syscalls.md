@@ -18,9 +18,9 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_vmo_create|✅|
 |SYS_process_create|✅|
 |SYS_vmar_allocate|⚠️|
-|SYS_object_get_property||
-|SYS_vmar_map|🚧|
-|SYS_object_set_property||
+|SYS_object_get_property|⚠️|
+|SYS_vmar_map|⚠️|
+|SYS_object_set_property|⚠️|
 |SYS_cprng_draw_once||
 |SYS_vmo_write|🚧|
 |SYS_thread_create|🚧|
