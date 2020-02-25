@@ -24,11 +24,11 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_cprng_draw_once|⚠️|
 |SYS_vmo_write|✅|
 |SYS_thread_create|✅|
-|SYS_task_suspend_token||
-|SYS_process_start|🚧|
-|SYS_object_wait_one|🚧|
-|SYS_thread_write_state||
-|SYS_process_exit||
+|SYS_task_suspend_token|✅|
+|SYS_process_start|✅|
+|SYS_object_wait_one|✅|
+|SYS_thread_write_state|⚠️|
+|SYS_process_exit|⚠️|
 |SYS_object_get_info||
 |SYS_vmo_replace_as_executable||
 |SYS_vmo_get_size|🚧|
