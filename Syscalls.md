@@ -29,10 +29,10 @@ The following syscalls are in order of first called by user programs from `userb
 |SYS_object_wait_one|✅|
 |SYS_thread_write_state|⚠️|
 |SYS_process_exit|⚠️|
-|SYS_object_get_info||
-|SYS_vmo_replace_as_executable||
-|SYS_vmo_get_size|🚧|
-|SYS_channel_create|🚧|
+|SYS_object_get_info|⚠️|
+|SYS_vmo_replace_as_executable|⚠️|
+|SYS_vmo_get_size|✅|
+|SYS_channel_create|✅|
 |SYS_vmo_create_child||
 |SYS_handle_replace|🚧|
 |SYS_channel_write|🚧|
