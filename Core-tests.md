@@ -1,3 +1,9 @@
+Test status of [Zircon unit tests](https://fuchsia.dev/fuchsia-src/development/testing/testing).
+
+Test files are in `/boot/test/core` directory.
+
+Now all test results are collected on QEMU. There may be some problems on real PC.
+
 | Test | Status |
 | ---- | ------ |
 |c11-condvar|✅ 3/3|
