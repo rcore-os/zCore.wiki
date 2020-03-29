@@ -9,8 +9,8 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |ConditionalVariableTest|✅ 3/3|
 |C11MutexTest|✅ 5/5|
 |C11ThreadTest|⚠️ 5/6|
-|ChannelInternalTest||
-|ChannelTest||
+|ChannelInternalTest|✅2/2|
+|ChannelTest|⚠️15/38|
 |ChannelWriteEtcTest||
 |ClockTest||
 |DebugLogTest||
