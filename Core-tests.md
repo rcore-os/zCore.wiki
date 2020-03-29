@@ -8,19 +8,18 @@ Now all test results are collected on QEMU. There may be some problems on real P
 | ---- | ------ |
 |ConditionalVariableTest|✅ 3/3|
 |C11MutexTest|✅ 5/5|
-|C11ThreadTest|⚠️ 5/6|
+|C11ThreadTest|✅5/6|
 |ChannelInternalTest|✅2/2|
-|ChannelTest|⚠️15/38|
-|ChannelWriteEtcTest||
-|ClockTest||
-|DebugLogTest||
-|ProcessDebugUtilsTest||
-|DefaultExceptionHandlerTest||
-|ExecutableTlsTest||
-|EventPairTest||
-|FifoTest||
-|FPUTest||
-|FutexTest||
+|ChannelTest|✅38/38|
+|ChannelWriteEtcTest|⚠️0/27|
+|ClockTest|✅2/2|
+|ProcessDebugUtilsTest|✅1/1|
+|ProcessDebugTest|⚠️0/4|
+|ExecutableTlsTest|✅12/12|
+|EventPairTest|⚠️0/8|
+|FifoTest|⚠️0/9|
+|FPUTest|⚠️0/1|
+|FutexTest|✅3/14|
 |HandleCloseTest||
 |HandleDup||
 |HandleInfoTest||
