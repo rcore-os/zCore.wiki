@@ -23,10 +23,10 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |HandleCloseTest|⚠️ 2/3|
 |HandleDup|✅ 4/4|
 |HandleInfoTest|⚠️ 3/4|
-|HandleTransferTest|⚠️ 1/2|
-|HandleWaitTest||
+|HandleTransferTest|✅ 2/2|
+|HandleWaitTest|✅2/2|
 |InterruptTest||
-|JobTest||
+|JobTest|⚠️ 3/26|
 |MemoryMappingTest||
 |ObjectChildTest||
 |ObjectGetInfoTest||
