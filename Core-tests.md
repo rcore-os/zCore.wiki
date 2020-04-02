@@ -24,7 +24,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |HandleDup|✅ 4/4|
 |HandleInfoTest|⚠️ 3/4|
 |HandleTransferTest|✅ 2/2|
-|HandleWaitTest|✅2/2|
+|HandleWaitTest|✅ 2/2|
 |InterruptTest|⚠️ 1/7|
 |JobTest|⚠️ 3/26|
 |MemoryMappingTest|⚠️ 5/8|
@@ -40,19 +40,19 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |PortTest|⚠️ 8/18|
 |ProcessTest|⚠️ 2/26|
 |SchedulerProfileTest|❌ 0/14|
-|Pthread|❌ 0/6|
-|PThreadBarrierTest|❌ 0/3|
-|PthreadTls|❌ 0/1|
+|Pthread|✅ 6/6|
+|PThreadBarrierTest|✅ 3/3|
+|PthreadTls|✅ 1/1|
 |Resource|❌ 0/11|
 |SocketTest|⚠️ 2/26|
-|StackTest|⚠️ 1/2|
+|StackTest|✅ 2/2|
 |StreamTestCase|❌ 0/11|
-|SyncCompletionTest|⚠️ 1/11|
-|SyncCondition|❌ 0/2|
-|SyncMutex|❌ 0/3|
+|SyncCompletionTest|⚠️ 4/11|
+|SyncCondition|✅ 2/2|
+|SyncMutex|✅ 3/3|
 |SystemEvent|❌ 0/9|
-|Threads|❌ 0/36|
-|TicksTest|❌ 0/1|
+|Threads|⚠️ 5/36|
+|TicksTest|✅ 1/1|
 |Vmar|⚠️ 4/33|
 |VmoCloneTestCase|❌ 0/6|
 |VmoClone2TestCase|⚠️ 7/41|
