@@ -11,52 +11,52 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |C11ThreadTest|✅ 6/6|
 |ChannelInternalTest|✅ 2/2|
 |ChannelTest|✅ 38/38|
-|ChannelWriteEtcTest|⚠️ 0/27|
+|ChannelWriteEtcTest|❌ 0/27|
 |ClockTest|✅ 2/2|
 |ProcessDebugUtilsTest|✅ 1/1|
-|ProcessDebugTest|⚠️ 0/4|
+|ProcessDebugTest|❌ 0/4|
 |ExecutableTlsTest|✅ 12/12|
 |EventPairTest|✅ 8/8|
-|FifoTest|⚠️ 0/9|
-|FPUTest|⚠️ 0/1|
+|FifoTest|❌ 0/9|
+|FPUTest|❌ 0/1|
 |FutexTest|⚠️ 11/14|
 |HandleCloseTest|⚠️ 2/3|
 |HandleDup|✅ 4/4|
 |HandleInfoTest|⚠️ 3/4|
 |HandleTransferTest|✅ 2/2|
 |HandleWaitTest|✅2/2|
-|InterruptTest||
+|InterruptTest|⚠️ 1/7|
 |JobTest|⚠️ 3/26|
-|MemoryMappingTest||
-|ObjectChildTest||
-|ObjectGetInfoTest||
-|JobGetInfoTest||
-|ProcessGetInfoTest||
-|TaskGetInfoTest||
-|ThreadGetInfoTest||
-|VmarGetInfoTest||
-|ObjectWaitOneTest||
-|Pager||
-|PortTest||
-|ProcessTest||
-|SchedulerProfileTest||
-|Pthread||
-|PThreadBarrierTest||
-|PthreadTls||
-|Resource||
-|SocketTest||
-|StackTest||
-|StreamTestCase||
-|SyncCompletionTest||
-|SyncCondition||
-|SyncMutex||
-|SystemEvent||
-|Threads||
-|TicksTest||
-|Vmar||
-|VmoCloneTestCase||
-|VmoClone2TestCase||
-|VmoSignalTestCase||
-|VmoSliceTestCase||
-|VmoZeroTestCase||
-|VmoTestCase||
+|MemoryMappingTest|⚠️ 5/8|
+|ObjectChildTest|❌ 0/1|
+|ObjectGetInfoTest|⚠️ 1/4|
+|JobGetInfoTest|⚠️ 12/39|
+|ProcessGetInfoTest|❌ 0/69|
+|TaskGetInfoTest|⚠️ 2/12|
+|ThreadGetInfoTest|⚠️ 28/41|
+|VmarGetInfoTest|⚠️ 19/21|
+|ObjectWaitOneTest|⚠️ 3/4|
+|Pager|❌ 0/76|
+|PortTest|⚠️ 8/18|
+|ProcessTest|⚠️ 2/26|
+|SchedulerProfileTest|❌ 0/14|
+|Pthread|❌ 0/6|
+|PThreadBarrierTest|❌ 0/3|
+|PthreadTls|❌ 0/1|
+|Resource|❌ 0/11|
+|SocketTest|⚠️ 2/26|
+|StackTest|⚠️ 1/2|
+|StreamTestCase|❌ 0/11|
+|SyncCompletionTest|⚠️ 1/11|
+|SyncCondition|❌ 0/2|
+|SyncMutex|❌ 0/3|
+|SystemEvent|❌ 0/9|
+|Threads|❌ 0/36|
+|TicksTest|❌ 0/1|
+|Vmar|⚠️ 4/33|
+|VmoCloneTestCase|❌ 0/6|
+|VmoClone2TestCase|⚠️ 7/41|
+|VmoSignalTestCase|❌ 0/3|
+|VmoSliceTestCase|❌ 0/14|
+|VmoZeroTestCase|❌ 0/12|
+|VmoTestCase|⚠️ 1/27|
