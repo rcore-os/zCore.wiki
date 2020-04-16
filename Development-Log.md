@@ -1,3 +1,13 @@
+## 2020.04.15
+
+#### PQL
+修复了 trap 6 的问题，原因是 debug_read 给了错误的输出。
+之后就能看到出现 `sys_iommu_create` 了。
+
+#### WRJ
+实现了简单的 kcounter。
+在 LOG 中打印当前 tid+pid。这个需要 executor 提供 Task Local Storage 支持，目前仅在 libos 上有效。
+
 ## 2020.04.14
 
 #### WRJ
