@@ -1,3 +1,16 @@
+## 2020.04.18
+
+#### WRJ
+Zircon libos 能够运行 shell 了！
+
+之前 libos 卡在一个神秘 `ud2` 导致的 SIGILL 上面。经过一路侦查，发现它位于 vdso 中的一个复合操作中： `zx_vmar_unmap_handle_close_thread_exit`。这个 syscall 是单独用汇编写的，所以之前 syscall -> function-call 的补丁漏掉了这种情况，导致它直接执行 syscall 指令进入 host 然后返回了错误（这个问题在 Linux musl libc 中也多次出现）。由于 syscall 并没有结束当前线程，不符合预期结果，所以 vdso 之后就执行 `ud2` 主动挂掉了。
+
+一开始的解决方法就是把这里的 syscall 也改成 function-call，不过紧接着又出现了新的问题：SIGFAULT！而且是发生在 Rust 库的 `stack_overflow` 处理函数中。这说明用户程序发生了一次 SIGFAULT，然后被 Rust stdlib 捕获处理后又发生了一次（由于 fs 没有切换回来，因此访问 TLS 会挂掉）。经查发现用户程序 SIGFAULT 的位置跟刚才一样。这时才意识到这个复合 syscall 另有玄机。
+
+之所以要把三个操作合一用汇编写，原因是第一个 unmap 操作用于把当前线程栈清理掉，而一旦成功后栈就不存在了，只能访问寄存器，所以这波操作无法在 C 中实现。注意！此时是可以执行 `syscall` 指令的，因为它不会访问栈。但是！我们之前把它改成了函数调用 `call` 指令，这时就会 push rip 到栈上，于是就炸了。经过一番思考，感觉在没有栈的情况下很难用其它方法跳到内核，还不如直接在内核里特殊处理，新增一个 syscall 来完成复合操作，用户态只需把它当成一个 syscall 处理就行了。
+
+经过上述修改，在 Linux 上 libos 已经没有其它异常了，在 macOS 上还时不时会有神秘错误（比如 SIGBUS）。之后实现了一下 HAL-Unix 中的读函数：开一个线程来阻塞读 stdin（模拟内核中断处理函数），把数据通过“管道”转发到用户线程。这样 libos 中就可以跑 shell 了！
+
 ## 2020.04.17
 
 #### PQL
