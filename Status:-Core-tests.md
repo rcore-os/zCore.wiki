@@ -54,8 +54,8 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |Threads|⚠️ 5/36|
 |TicksTest|✅ 1/1|
 |Vmar|⚠️ 4/33|
-|VmoCloneTestCase|❌ 0/6|
-|VmoClone2TestCase|⚠️ 7/41|
+|VmoCloneTestCase|✅ 6/6|
+|VmoClone2TestCase|⚠️ 9/41|
 |VmoSignalTestCase|❌ 0/3|
 |VmoSliceTestCase|❌ 0/14|
 |VmoZeroTestCase|❌ 0/12|
