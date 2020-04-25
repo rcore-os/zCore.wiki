@@ -18,7 +18,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |ExecutableTlsTest|✅ 12/12|
 |EventPairTest|✅ 8/8|
 |FifoTest|❌ 0/9|
-|FPUTest|❌ 0/1|
+|FPUTest|✅ 1/1|
 |FutexTest|⚠️ 11/14|
 |HandleCloseTest|⚠️ 2/3|
 |HandleDup|✅ 4/4|
@@ -55,8 +55,11 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |TicksTest|✅ 1/1|
 |Vmar|⚠️ 4/33|
 |VmoCloneTestCase|✅ 6/6|
-|VmoClone2TestCase|⚠️ 9/41|
-|VmoSignalTestCase|❌ 0/3|
+|VmoClone2TestCase|⚠️ 22/41|
+|VmoCloneDisjointClonesTests|✅ 2/2|
+|VmoCloneResizeTests|❌ 0/2|
+|ProgressiveCloneDiscardTests|❌ 0/2|
+|VmoSignalTestCase|✅ 3/3|
 |VmoSliceTestCase|❌ 0/14|
 |VmoZeroTestCase|❌ 0/12|
 |VmoTestCase|⚠️ 1/27|
