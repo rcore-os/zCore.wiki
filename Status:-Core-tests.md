@@ -55,11 +55,11 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |TicksTest|✅ 1/1|
 |Vmar|⚠️ 4/33|
 |VmoCloneTestCase|✅ 6/6|
-|VmoClone2TestCase|⚠️ 22/41|
+|VmoClone2TestCase|⚠️ 29/41|
 |VmoCloneDisjointClonesTests|✅ 2/2|
 |VmoCloneResizeTests|⚠️ 3/4|
 |ProgressiveCloneDiscardTests|❌ 0/2|
 |VmoSignalTestCase|✅ 3/3|
 |VmoSliceTestCase|❌ 0/14|
-|VmoZeroTestCase|❌ 0/12|
+|VmoZeroTestCase|✅ 12/12|
 |VmoTestCase|⚠️ 7/27|
