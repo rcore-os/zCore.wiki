@@ -58,7 +58,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |VmoClone2TestCase|⚠️ 29/41|
 |VmoCloneDisjointClonesTests|✅ 2/2|
 |VmoCloneResizeTests|⚠️ 3/4|
-|ProgressiveCloneDiscardTests|❌ 0/2|
+|ProgressiveCloneDiscardTests|✅ 2/2|
 |VmoSignalTestCase|✅ 3/3|
 |VmoSliceTestCase|⚠️ 13/15|
 |VmoZeroTestCase|✅ 12/12|
