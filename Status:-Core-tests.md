@@ -1,5 +1,7 @@
 Test status of [Zircon unit tests](https://fuchsia.dev/fuchsia-src/development/testing/testing).
 
+Fuchsia source version: 2020-04-13.
+
 Test files are in `/boot/test/core` directory.
 
 Now all test results are collected on QEMU. There may be some problems on real PC.
@@ -17,7 +19,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |ProcessDebugTest|❌ 0/4|
 |ExecutableTlsTest|✅ 12/12|
 |EventPairTest|✅ 8/8|
-|FifoTest|⚠️ 6/9|
+|FifoTest|✅ 9/9|
 |FPUTest|✅ 1/1|
 |FutexTest|⚠️ 11/14|
 |HandleCloseTest|⚠️ 2/3|
@@ -35,7 +37,8 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |TaskGetInfoTest|⚠️ 9/12|
 |ThreadGetInfoTest|⚠️ 28/41|
 |VmarGetInfoTest|⚠️ 19/21|
-|ObjectWaitOneTest|⚠️ 3/4|
+|ObjectWaitOneTest|✅ 5/5|
+|ObjectWaitManyTest|✅ 5/5|
 |Pager|❌ 0/76|
 |PortTest|⚠️ 8/18|
 |ProcessTest|⚠️ 4/26|
