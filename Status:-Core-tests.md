@@ -13,7 +13,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |C11ThreadTest|✅ 6/6|
 |ChannelInternalTest|✅ 2/2|
 |ChannelTest|✅ 38/38|
-|ChannelWriteEtcTest|❌ 0/27|
+|ChannelWriteEtcTest|✅ 27/27|
 |ClockTest|✅ 2/2|
 |ProcessDebugUtilsTest|✅ 1/1|
 |ProcessDebugTest|❌ 0/4|
