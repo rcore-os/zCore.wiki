@@ -1,3 +1,14 @@
+## 2020.05.04
+
+#### WRJ
+实现了 `sys_pc_firmware_tables`，同时更新 rboot 获取 SMBIOS 的地址。
+
+之后用户程序就开始用 in/out 指令访问 IO Port，引起了 General Protection Fault。我直接在 rflags 中加入了 IOPL，允许用户态访问全部 IO Port。后续还需要进一步设置 TSS 中的 IO Port Bitmap，并实现 `sys_ioports_{require, release}` 以正确控制访问权限。
+
+更新了 `bitmap-allocator`，把 `log2` 改成了 Rust 内置函数实现，顺便修复了之前逆序分配物理帧的行为，改成了顺序分配。结果发现 zCore 跑不起来了，问题出在杰哥之前在 rCore 里写的自动扩容内核堆上，它依赖了物理帧逆序分配的“特性”。于是我干脆把它删掉了……
+
+同时 PQL 实现了 `sys_channel_write_etc`，通过了全部测试，并且能够运行 microbenchmark 了！我俩各自在 Linux 的 QEMU-KVM 上面跑了一发 Vmo benchmark，并和官方 Zircon 做了对比。不出意外，很多确实比官方慢，但也有一些异常地快。我怀疑是 zCore 的计时还有问题，因为目前在 QEMU 中读不到 CPU 主频，直接假设为 3 GHz，所以跑出来的结果并不准确。这方面还有待进一步分析。
+
 ## 2020.04.28
 
 #### WRJ
