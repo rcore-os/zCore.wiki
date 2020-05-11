@@ -8,6 +8,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 
 | Test | Status |
 | ---- | ------ |
+|Bti|⚠️ 7/8|
 |ConditionalVariableTest|✅ 3/3|
 |C11MutexTest|✅ 5/5|
 |C11ThreadTest|✅ 6/6|
