@@ -28,7 +28,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |HandleInfoTest|⚠️ 3/4|
 |HandleTransferTest|✅ 2/2|
 |HandleWaitTest|✅ 2/2|
-|InterruptTest|⚠️ 1/7|
+|InterruptTest|⚠️ 5/7|
 |JobTest|⚠️ 8/26|
 |MemoryMappingTest|⚠️ 5/8|
 |ObjectChildTest|✅ 1/1|
@@ -48,7 +48,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |PThreadBarrierTest|✅ 3/3|
 |PthreadTls|✅ 1/1|
 |Resource|❌ 0/11|
-|SocketTest|⚠️ 2/26|
+|SocketTest|⚠️ 16/26|
 |StackTest|✅ 2/2|
 |StreamTestCase|❌ 0/11|
 |SyncCompletionTest|⚠️ 4/11|
