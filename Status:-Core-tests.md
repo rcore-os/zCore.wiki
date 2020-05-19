@@ -22,10 +22,10 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |EventPairTest|✅ 8/8|
 |FifoTest|✅ 9/9|
 |FPUTest|✅ 1/1|
-|FutexTest|⚠️ 11/14|
+|FutexTest|✅ 14/14|
 |HandleCloseTest|⚠️ 2/3|
 |HandleDup|✅ 4/4|
-|HandleInfoTest|⚠️ 3/4|
+|HandleInfoTest|✅ 4/4|
 |HandleTransferTest|✅ 2/2|
 |HandleWaitTest|✅ 2/2|
 |InterruptTest|⚠️ 5/7|
