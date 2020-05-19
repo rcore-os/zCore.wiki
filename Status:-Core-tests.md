@@ -48,7 +48,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |PThreadBarrierTest|✅ 3/3|
 |PthreadTls|✅ 1/1|
 |Resource|❌ 0/11|
-|SocketTest|⚠️ 16/26|
+|SocketTest|⚠️ 24/26|
 |StackTest|✅ 2/2|
 |StreamTestCase|❌ 0/11|
 |SyncCompletionTest|⚠️ 4/11|
