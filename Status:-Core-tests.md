@@ -51,7 +51,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |SocketTest|⚠️ 24/26|
 |StackTest|✅ 2/2|
 |StreamTestCase|❌ 0/11|
-|SyncCompletionTest|⚠️ 4/11|
+|SyncCompletionTest|✅ 11/11|
 |SyncCondition|✅ 2/2|
 |SyncMutex|✅ 3/3|
 |SystemEvent|❌ 0/9|
