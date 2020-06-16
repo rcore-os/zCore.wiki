@@ -1,19 +1,28 @@
-The map of zircon sycall and zCore syscall 
+## The map of zircon sycall and zCore syscall 
 
-[temp doc] 
 
-暂时参考为0610版zircon
+
+## 基于zircon 2020.06.10
+### Total number of syscalls
+- Total = 153  
+### Completeness of syscalls
+- 100% Finished （已经完成） = 61  
+- XX%  0<XX<100% (部分完成/不完善) = 31 
+- 0%  （完全没做）= 61  
+
 
 | Status | Description         |
 | ------ | ------------------- |
-| ✅     | Done                |
-| ⚠️      | Partial Implemented |
-| ？     | May be not sure     |
-|        | Todo                |
+| ✅     | 已经完成             |
+| ⚠️      | 部分完成             |
+| ？     | 不完善               |
+|        | 完全没做             |
 
-由于信息的不实时性、  
-部分完成 里 有可能 有 不准确、如果完成请前来认领、  
-如果发现错误、也感谢指出、和提供信息、  
+- “已经完成”表示通过了基本测试集。  
+- “部分完成”/“不完善”有bug或实现不全，不能通过基本测试集
+- “完全没做”等待认领  
+
+即使已经完成的，也可能有错误。如果发现错误、请在issues/PR方式提供信息。 谢谢！  
 
 ## 内核对象划分
 
@@ -335,11 +344,6 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | 151 | pci_query_irq_mode        |             | ✅
 | 152 | pci_reset_device          |             |
 | 153 | pci_set_irq_mode          |             |
-          
-finish = 61  
-total = 153  
-remain = 61  
-do_but_not_sure = 31
                             
                                    
 ## 总汇
