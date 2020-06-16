@@ -4,6 +4,18 @@ The map of zircon sycall and zCore syscall
 
 暂时参考为0610版zircon
 
+| Status | Description         |
+| ------ | ------------------- |
+| ✅     | Done                |
+| ⚠️      | Partial Implemented |
+| ？     | May be not sure     |
+|        | Todo                |
+
+由于信息的不实时性、  
+部分完成 里 有可能 有 不准确、如果完成请前来认领  
+
+如果发现错误、也感谢指出、和提供信息  
+
 ## 内核对象划分
 
 | syscall type                           | count |
