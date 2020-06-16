@@ -57,8 +57,8 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | id | zircon syscall      | description                                       | zcore |
 |----|---------------------|---------------------------------------------------|-------|
 | 5  | object_get_child    | find the child of an object by its koid           |       |
-| 6  | object_get_info     | obtain information about an object                | ✅?   |
-| 7  | object_get_property | read an object property                           | ✅?   |
+| 6  | object_get_info     | obtain information about an object                |       |
+| 7  | object_get_property | read an object property                           |       |
 | 8  | object_set_profile  | apply a profile to a thread                       |       |
 | 9  | object_set_property | modify an object property                         |       |
 | 10 | object_signal       | set or clear the user signals on an object        |       |
@@ -158,7 +158,7 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | 56 | port_create    |             | ✅    |
 | 57 | port_queue     |             |
 | 58 | port_wait      |             | ✅    |
-| 59 | port_cancel    |             |
+| 59 | port_cancel    |             | ✅?
                
 ### Futexes       
 | id | zircon syscall | description | zcore |
@@ -173,7 +173,7 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | 63 | vmo_create                |             | ✅    |
 | 64 | vmo_read                  |             | ✅    |
 | 65 | vmo_write                 |             |
-| 66 | vmo_create_child          |             |
+| 66 | vmo_create_child          |             | ✅?
 | 67 | vmo_get_size              |             |
 | 68 | vmo_set_size              |             | ✅    |
 | 69 | vmo_op_range              |             |
@@ -222,7 +222,7 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 |----|----------------|-------------|-------|
 | 93 | timer_create   |             | ✅    |
 | 94 | timer_set      |             | ✅    |
-| 95 | timer_cancel   |             | ✅?   |
+| 95 | timer_cancel   |             | ✅    |
                           
 ### Hypervisor guests  
 | id | zircon syscall | description | zcore |
