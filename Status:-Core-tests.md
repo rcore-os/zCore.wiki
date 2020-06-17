@@ -67,3 +67,55 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |VmoSliceTestCase|⚠️ 15/15|
 |VmoZeroTestCase|✅ 12/12|
 |VmoTestCase|⚠️ 13/27|
+
+
+Now ,there is a not working well test case name list.  
+
+Waiting for passed.
+
+Note: '*' is a wildcard which mean more than one test case.
+
+This list and doc can be updated if you complete the zcore code to pass any of the following tests.
+
+```txt
+-Bti.NoDelayedUnpin
+-ProcessDebugTest.*
+-ProcessDebugVDSO.*
+-HandleCloseTest.ManyDuplicateTest*
+-JobTest.*
+-JobGetInfoTest.InfoJobProcessesPartiallyUnmappedBufferIsInvalidArgs
+-JobGetInfoTest.InfoJobChildrenPartiallyUnmappedBufferIsInvalidArgs
+-PortTest.AsyncWaitInvalidOption
+-PortTest.Timestamp
+-PortTest.QueueTooMany
+-PortStressTest.*
+-ProcessTest.Kill*
+-ProcessTest.ProcessWaitAsyncCancelSelf
+-Pthread.*
+-PThreadBarrierTest.SingleThreadWinsBarrierObjectResetsBetweenIterations
+-SyncMutex.NoRecursion
+-Threads.ThreadStartWithZeroInstructionPointer
+-Threads.SuspendMultiple
+-Threads.Reading*State
+-Threads.WriteReadDebugRegisterState
+-Threads.DebugRegistersValidation
+-Vmar.*
+-VmoClone2TestCase.PinClonePages
+-VmoClone2TestCase.ContiguousVmo*
+-VmoCloneResizeTests.ContiguousVmoResize*
+-VmoTestCase.ReadOnlyMap
+-VmoTestCase.NoPermMap
+-VmoTestCase.NoPermProtect
+-VmoTestCase.Commit
+-VmoTestCase.CacheOp
+-VmoTestCase.ResizeHazard
+-VmoTestCase.Cache*
+-VersionTest.*
+-BadAccessTest.*
+-DefaultExceptionHandlerTest.*
+-InterruptTest.BindTriggeredIrqToPort
+-InterruptTest.WaitThreadFunctionsAfterSuspendResume
+-*Profile*
+-SystemEvent.*
+-Resource.*
+```
