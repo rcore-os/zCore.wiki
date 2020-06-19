@@ -9,7 +9,8 @@
 3. 支线：补充功能和修复 bug，通过官方的单元测试
 
 ### 已经完成
-1. 主线：实现 Zircon 原始启动流程，支持运行到 shell（已完成，@PanQL @wangrunji0408）
+1. 主线：实现 Zircon 原始启动流程，支持运行到 shell（已完成，@PanQL @wangrunji04081）
+1. 主线：实现 Linux 原始启动流程，支持运行到 busybox for alpine linux（已完成，@wangrunji04081）
 
 ## 帮助修复单元测试
 
