@@ -7,6 +7,8 @@ Welcome to the zCore wiki!
 
 ## [Development Log](https://github.com/rcore-os/zCore/wiki/Development-Log)
 
+## [How to contribute](https://github.com/rcore-os/zCore/wiki/Contribution)
+
 ## Status
 - [core-tests benchmark](https://github.com/rcore-os/zCore/wiki/Status:-Core-tests)
 - [performance comparison](https://github.com/rcore-os/zCore/wiki/Status:-Microbenchmarks)
