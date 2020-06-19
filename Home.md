@@ -1,6 +1,11 @@
 Welcome to the zCore wiki!
 
-## News of zCore
+## News
 - [2020.05.02 下一代 Rust OS：zCore 正式发布](https://zhuanlan.zhihu.com/p/137733625)
 
-## [Documents of zCore](https://github.com/rcore-os/zCore/wiki/documents-of-zcore)
+## [Documents](https://github.com/rcore-os/zCore/wiki/documents-of-zcore)
+
+## Status
+- [core-tests benchmark](https://github.com/rcore-os/zCore/wiki/Status:-Core-tests)
+- [performance comparison](https://github.com/rcore-os/zCore/wiki/Status:-Microbenchmarks)
+- [status of syscall implementation](https://github.com/rcore-os/zCore/wiki/Status:-Syscalls)
