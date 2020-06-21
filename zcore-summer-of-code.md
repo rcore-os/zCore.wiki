@@ -1,4 +1,7 @@
 # zCore Summer of Code
+## 时间安排
+8月1日-- 8月31日
+
 ## zCore讲解与学习（7天）
 - zCore结构和核心组件
 - zCore系统调用
@@ -11,11 +14,10 @@
 
 1. 项目标题：zCore 的文档与单元测试完善
 2. 项目描述：zCore 是用 Rust 重新实现的 Zircon 微内核。目前我们已经按照官方文档的描述，实现了诸多 Zircon 内核对象，支持运行 shell 等基础程序。然而，随着后期开发进程的加快，大量代码缺少文档描述，并且没有实现单元测试，只能在 QEMU 中运行用户程序以检验代码正确性。本项目的目标是完善 zCore 的文档及单元测试，使其成为一个高质量的 Rust 社区项目。
-3. 项目难度：中
+3. 项目难度：低
 4. 项目社区导师：王润基
 5. 导师联系方式：wangrunji0408 AT 163.com
-6. 合作导师联系方式（选填）：潘庆霖，panqinglin00 AT 163.com
-7. 项目产出要求：
+6. 项目产出要求：
    - 补充完善 zCore 各模块的代码文档。
 
      目标是通过 `#![deny(missing_docs)]` 编译，并且能够让开发者通过阅读文档，快速理解 zCore 的代码结构和各部分功能。
@@ -24,11 +26,11 @@
      目标让 `zircon-object` 模块的测试覆盖率提高到 90% 以上。
    - （可选）在 CI 中支持运行集成测试。
      目标是最大化整体的测试覆盖率。
-8. 项目技术要求：
+7. 项目技术要求：
    - 具备一定的 Rust 语言基础，能看懂并模仿现有代码即可
    - 熟悉操作系统原理与简易实现
    - 具有基础英文阅读和写作能力
-9. 相关的开源软件仓库列表：
+8. 相关的开源软件仓库列表：
    - https://github.com/rcore-os/zCore （zCore 仓库）
    - https://rcore-os.github.io/zCore/zircon_object （zCore 代码文档）
    - https://fuchsia.dev/fuchsia-src/reference （Zircon 官方文档）
