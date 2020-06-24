@@ -1,9 +1,10 @@
 # zCore Summer of Code
+
 ## 时间安排
-8月1日-- 8月31日
+预计时间（可能有调整） 8月1日-- 8月31日
 
 ## 人员安排
-可远程或到鹏程实验室集中研发
+通过[rCore Labs Tutorial](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code)学习的同学将获得深圳鹏城实验室资助，到深圳鹏程实验室进行如下所示的zCore操作系统研发。
 
 ## 日程：第一阶段：zCore讲解与学习（7天）
 - zCore结构和核心组件
