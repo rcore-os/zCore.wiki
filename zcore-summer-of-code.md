@@ -7,6 +7,8 @@
 - 王润基
 - 潘庆霖
 
+注意：由于疫情，远程指导的可能性很大
+
 ## 人员安排
 通过[rCore Labs Tutorial](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code)学习的同学将获得深圳鹏城实验室资助，到深圳鹏程实验室进行如下所示的zCore操作系统研发。
 
