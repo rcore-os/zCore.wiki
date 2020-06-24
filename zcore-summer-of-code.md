@@ -1,4 +1,4 @@
-# zCore Summer of Code
+# zCore Summer of Code（初稿）
 
 ## 时间安排
 预计时间（可能有调整） 8月1日-- 8月31日
