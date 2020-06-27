@@ -20,13 +20,13 @@
 ## 人员安排
 通过第一阶段[rCore Labs Tutorial](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code)学习的的review的同学将获得深圳鹏城实验室资助，到深圳鹏程实验室进行第二阶段如下所示的zCore操作系统研发。
 
-## 日程：第一阶段：zCore讲解与学习（7天）
+## 日程：第一周：zCore讲解与学习（7天）
 - zCore结构和核心组件
 - zCore系统调用
 - zCore硬件移植与驱动开发
 - zCore应用开发
 
-## 日程：第二阶段：zCore研究项目 (24天)
+## 日程：第二~第四周：zCore研究项目 (24天)
 目前设置了5个项目，学生可选择参加下面的项目，指导老师制定以周为单位的项目研究计划。
 
 ### zCore 的文档与单元测试完善
