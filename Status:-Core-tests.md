@@ -17,7 +17,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |ChannelWriteEtcTest|✅ 27/27|
 |ClockTest|✅ 2/2|
 |ProcessDebugUtilsTest|✅ 1/1|
-|ProcessDebugTest|❌ 0/4|
+|ProcessDebugTest|✅ 4/4|
 |ExecutableTlsTest|✅ 12/12|
 |EventPairTest|✅ 8/8|
 |FifoTest|✅ 9/9|
@@ -64,7 +64,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |VmoCloneResizeTests|⚠️ 2/4|
 |ProgressiveCloneDiscardTests|✅ 2/2|
 |VmoSignalTestCase|✅ 3/3|
-|VmoSliceTestCase|⚠️ 15/15|
+|VmoSliceTestCase|✅ 15/15|
 |VmoZeroTestCase|✅ 12/12|
 |VmoTestCase|⚠️ 13/27|
 
