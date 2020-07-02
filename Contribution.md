@@ -21,7 +21,7 @@
 
 Fuchsia 官方提供了一些用户态的测例，代码位于 `zircon/system/utest` 目录中，生成的程序位于 bootfs 中的 `test/core-*`。在我们预编译好的 `bringup.zbi` 中可以找到它。
 
-运行测试的方法：在 shell 启动后输入 `runtests --all`，会运行全部测试。如果只需要运行特定测试，可以加参数，例如 `runtests -n channel-test`。其它参数可以用 `-h` 查看。
+运行测试的方法：在 shell 启动后输入 `runtests --all`，会运行全部测试。如果只需要运行特定测试，可以加参数，例如 `runtests -n core-channel`。其它参数可以用 `-h` 查看。
 
 修复测试的一般流程是这样的：
 * 首先根据名字，找一个看上去容易修复的测试点
