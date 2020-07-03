@@ -2,13 +2,13 @@
 
 * 官方下载方式：https://fuchsia.dev/docs/development/source_code/README
 * 国内服务器(使用 `cipd`，`jiri`)：https://fuchsia-china.com/cipd-jiri-china-server/
-* 国内服务器(源码包，不定期更新)：https://mirrors.sirung.org/fuchsia/source-code/
+* 社区源码包(不定期更新)：https://mirrors.sirung.org/fuchsia/source-code/
 
 下载并解压后整个目录大小约 28 GB。
 
 # 2. 配置
 
-选择目标平台 x64，并包含 zircon core tests、microbenchmarks 和 hypervisor test：
+选择目标平台 x64 或 arm64，并包含 zircon core tests、microbenchmarks 和 hypervisor test：
 
 ```sh
 ./scripts/fx set bringup.x64 --with-base //garnet/packages/tests:zircon --with //src/tests/microbenchmarks --with //src/virtualization/tests:hypervisor_tests_pkg
@@ -29,7 +29,7 @@
 
 # 4. 后续操作
 
-各 prebuilt 镜像所在目录分别为：(以 x64 为例)
+生成的各 prebuilt 镜像所在目录分别为：(以 x64 为例)
 
 * [userboot.so](https://github.com/rcore-os/zCore/blob/master/prebuilt/zircon/x64/userboot.so): out/default.zircon/userboot-x64-clang/obj/kernel/lib/userabi/userboot/userboot.so
 * [libzircon.so](https://github.com/rcore-os/zCore/blob/master/prebuilt/zircon/x64/libzircon.so): out/default.zircon/user.vdso-x64-clang.shlib/obj/system/ulib/zircon/libzircon.so.debug
