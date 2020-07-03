@@ -33,5 +33,5 @@ Fuchsia 官方提供了一些用户态的测例，代码位于 `zircon/system/ut
 
 这个过程可以帮助你熟悉 Zircon 对象设计、具体接口语义，以及 zCore 的实现状态。
 
-假如你完成了修复工作，希望能及时通报进展，并尽快 merge 到开发分支中（目前是 executor 分支）。
+假如你完成了修复工作，请提交 PR，我们会尽快 Review 后 merge 到主分支中。
 
