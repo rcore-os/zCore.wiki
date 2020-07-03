@@ -49,6 +49,9 @@
      目标让 `zircon-object` 模块的测试覆盖率提高到 90% 以上。
    - （可选）在 CI 中支持运行集成测试。
      目标是最大化整体的测试覆盖率。
+   - （可选）在zCore中添加zircon/linux的syscall。
+     目标：完善添加zCore内核功能，让zCore通过更多的zircon tests(基于zircon的coretest)或Linux tests（基于musl libc的libc test）或相关应用
+
 7. 项目技术要求：
    - 具备一定的 Rust 语言基础，能看懂并模仿现有代码即可
    - 熟悉操作系统原理与简易实现
