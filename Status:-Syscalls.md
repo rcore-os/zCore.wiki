@@ -102,9 +102,9 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | id | zircon syscall       | description | zcore |
 |----|----------------------|-------------|-------|
 | 20 | process_create       |             | ✅    |
-| 21 | process_read_memory  |             |
+| 21 | process_read_memory  |             | ✅
 | 22 | process_start        |             | ✅    |
-| 23 | process_write_memory |             |
+| 23 | process_write_memory |             | ✅
 | 24 | process_exit         |             | ⚠️    |
                              
 ### Jobs (1/3)
@@ -370,9 +370,9 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | 18  | thread_start                        | cause a new thread to start executing                                          | ✅    |
 | 19  | thread_write_state                  |                                                                                |
 | 20  | process_create                      | create a new process within a job                                              | ✅    |
-| 21  | process_read_memory                 |                                                                                |
+| 21  | process_read_memory                 |                                                                                | ✅
 | 22  | process_start                       | cause a new process to start executing                                         | ✅    |
-| 23  | process_write_memory                |                                                                                |
+| 23  | process_write_memory                |                                                                                | ✅
 | 24  | process_exit                        |                                                                                |
 | 25  | job_create                          | create a new job within a job                                                  | ✅    |
 | 26  | job_set_critical                    |                                                                                |
