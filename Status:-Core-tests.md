@@ -41,7 +41,8 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |ObjectWaitOneTest|✅ 5/5|
 |ObjectWaitManyTest|✅ 5/5|
 |Pager|❌ 0/76|
-|PortTest|⚠️ 10/18|
+|PortTest|⚠️ 13/18|
+|PortStressTest|⚠️ 1/3|
 |ProcessTest|⚠️ 8/26|
 |SchedulerProfileTest|❌ 0/14|
 |Pthread|✅ 6/6|
