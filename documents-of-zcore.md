@@ -18,5 +18,9 @@
 
 ## Rust
 - [Carl Fredrik Samson: A practical guide to async in Rust](https://blog.logrocket.com/a-practical-guide-to-async-in-rust/)
+
+## VMM
+ - [Terenceli: A brief overview of cloud-hypervisor, a modern VMM](https://terenceli.github.io/%E6%8A%80%E6%9C%AF/2019/09/07/cloud-hypervisor)
+
 ## others
 * [Overview of zCore in MindMap, 2020](https://gitmind.cn/app/doc/923537729)
