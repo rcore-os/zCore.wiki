@@ -15,5 +15,8 @@
 
 ## Graphics
 - [Łukasz Adamczak: The three(ish) levels of QEMU VM graphics](https://czak.pl/2020/04/09/three-levels-of-qemu-graphics.html)
+
+## Rust
+- [Carl Fredrik Samson: A practical guide to async in Rust](https://blog.logrocket.com/a-practical-guide-to-async-in-rust/)
 ## others
 * [Overview of zCore in MindMap, 2020](https://gitmind.cn/app/doc/923537729)
