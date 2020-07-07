@@ -12,5 +12,8 @@
 - [杰哥: 使用 Rust 实现 VirtIO 驱动](https://jia.je/programming/2019/01/29/virtio-drivers-implementation/)
 - [杰哥: 使用 Rust 实现 e1000 驱动](https://jia.je/programming/2019/02/26/network-driver-again/) 
 
+
+## Graphics
+- [Łukasz Adamczak: The three(ish) levels of QEMU VM graphics](https://czak.pl/2020/04/09/three-levels-of-qemu-graphics.html)
 ## others
 * [Overview of zCore in MindMap, 2020](https://gitmind.cn/app/doc/923537729)
