@@ -10,9 +10,10 @@ Now all test results are collected on QEMU. There may be some problems on real P
 |-------|-------------|
 | ✅    | 已经完成        |
 | ⚠️   | 部分完成        |
-| ❌   | 完全没有完成        |
+| ❌    | 完全没有完成      |
 | -     | 没有变化        |
 | New！  | 新增          |
+| ❗    | 退步、着重注意     |
 
 | Test                         | Status  | Previous |
 |------------------------------|---------|----------|
@@ -48,7 +49,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 | ObjectChildTest              | ✅ 1/1  | -        |
 | ObjectGetInfoTest            | ✅ 4/4  | -        |
 | JobGetInfoTest               | ⚠️ 24/39 | -        |
-| ProcessGetInfoTest           | ⚠️ 24/69 | ⚠️ 25/69 |
+| ProcessGetInfoTest           | ⚠️ 24/69 ❗| ⚠️ 25/69 |
 | TaskGetInfoTest              | ⚠️ 12/14 | ⚠️ 11/12 |
 | ThreadGetInfoTest            | ⚠️ 28/41 | ⚠️ 26/41 |
 | VmarGetInfoTest              | ⚠️ 19/21 | -        |
