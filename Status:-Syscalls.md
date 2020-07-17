@@ -249,17 +249,17 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 ### Hypervisor guests  
 | id | zircon syscall | description | zcore |
 |----|----------------|-------------|-------|
-| 96 | guest_create   |             |
-| 97 | guest_set_trap |             |
+| 96 | guest_create   |             | ✅
+| 97 | guest_set_trap |             | ✅
                     
 ### Virtual CPUs           
 | id  | zircon syscall      | description | zcore |
 |-----|---------------------|-------------|-------|
-| 98  | vcpu_create         |             |
-| 99  | vcpu_resume         |             |
-| 100 | vcpu_interrupt      |             |
-| 101 | vcpu_read_state     |             |
-| 102 | vcpu_write_state    |             |
+| 98  | vcpu_create         |             | ✅
+| 99  | vcpu_resume         |             | ✅
+| 100 | vcpu_interrupt      |             | ✅
+| 101 | vcpu_read_state     |             | ✅
+| 102 | vcpu_write_state    |             | ✅
 | 103 | interrupt_bind_vcpu |             |
                 
 ### Global system information  
@@ -445,14 +445,14 @@ total = 4 + 10 + 5 + 5 + 3 + 3 + 1 + 2 + 6 + 4 + 6 + 3 + 3 + 4 + 3 + 10 + 6 + 5 
 | 93  | timer_create                        |                                                                                | ✅    |
 | 94  | timer_set                           |                                                                                | ✅    |
 | 95  | timer_cancel                        |                                                                                | ✅    |
-| 96  | guest_create                        |                                                                                |
-| 97  | guest_set_trap                      |                                                                                |
-| 98  | vcpu_create                         |                                                                                |
-| 99  | vcpu_resume                         |                                                                                |
-| 100 | vcpu_interrupt                      |                                                                                |
-| 101 | vcpu_read_state                     |                                                                                |
-| 102 | vcpu_write_state                    |                                                                                |
-| 103 | interrupt_bind_vcpu                 |                                                                                |
+| 96  | guest_create                        |                                                                                | ✅
+| 97  | guest_set_trap                      |                                                                                | ✅
+| 98  | vcpu_create                         |                                                                                | ✅
+| 99  | vcpu_resume                         |                                                                                | ✅
+| 100 | vcpu_interrupt                      |                                                                                | ✅
+| 101 | vcpu_read_state                     |                                                                                | ✅
+| 102 | vcpu_write_state                    |                                                                                | ✅
+| 103 | interrupt_bind_vcpu                 |                                                                                | 
 | 104 | system_get_dcache_line_size         |                                                                                |
 | 105 | system_get_features                 |                                                                                |
 | 106 | system_get_num_cpus                 |                                                                                |
