@@ -125,13 +125,13 @@
 
 15. 对参加下一届一生一芯项目的学弟学妹有什么建议? 
 
-## RISC-V 报告（谭章熹） ：RIOS lab：elevating the open RISC-V ecosystem world-class （初步安排在周三下午） 
+## RISC-V 报告（谭章熹） ：RIOS lab：elevating the open RISC-V ecosystem world-class （周三下午） 
 
 下午2：00从鹏城实验会出发，2：30左右抵达RIOS Lab 
 
 
-## 华为技术报告：OpenEuler和CPU芯片（初步安排在周四下午） 
-
+## 华为技术报告：OpenEuler和CPU芯片（周四下午 2 点，地点 1614 会议室）
+ 
 
 
 ### 实验任务分组 
