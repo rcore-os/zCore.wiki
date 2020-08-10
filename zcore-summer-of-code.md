@@ -1,7 +1,5 @@
 # zCore Summer of Code
 
-
-
 ## 相关信息
 - **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。
 - 由于疫情，远程指导的可能性很大，鼓励通过第一阶段[rCore Labs Tutorial](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code)学习的review且所属高校出具复课证明和健康证明的同学到鹏城实验室集中学习实践。
@@ -29,7 +27,9 @@
 
 ## zCore 整体设计（周二晚 7:00）
 
-@王润基 
+@王润基
+
+[讲稿](http://os.cs.tsinghua.edu.cn/oscourse/OsTrain2020?action=AttachFile&do=view&target=1-zcore-overview.pdf)
 
 主要内容： 
 
@@ -42,6 +42,8 @@
 
 @Sipeed @吴一凡
 
+讲稿：[Sipeed](http://os.cs.tsinghua.edu.cn/oscourse/OsTrain2020?action=AttachFile&do=view&target=Sipeed_MaixPy_JTAG.pptx)，[K210](http://os.cs.tsinghua.edu.cn/oscourse/OsTrain2020?action=AttachFile&do=view&target=K210+移植进展.pdf)
+
 主要内容：
 
 * K210上的机器学习芯片与操作系统的接口和优化、python的SDK包、sipeed的调试器介绍（吴一凡处理）
@@ -50,6 +52,8 @@
 ## zCore 硬件移植与驱动开发（周四晚 7:00）
 
 @王润基 
+
+[讲稿](http://os.cs.tsinghua.edu.cn/oscourse/OsTrain2020?action=AttachFile&do=view&target=2-zcore-driver.pdf)
 
 主要内容：
 
@@ -60,6 +64,8 @@
 ## zCore 内核对象和系统调用（周四晚 7:00）
 
 @王润基 
+
+[讲稿](http://os.cs.tsinghua.edu.cn/oscourse/OsTrain2020?action=AttachFile&do=view&target=3-zcore-object.pdf)
 
 主要内容：
 
@@ -79,6 +85,8 @@
 ## zCore 应用开发（周五晚 7:00）
 
 @肖络元
+
+[报告视频和开发材料](https://storage.openthos.com/d/7ee6e6faec4949f6b615/)
 
 主要内容：
 
