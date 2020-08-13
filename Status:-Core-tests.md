@@ -32,6 +32,7 @@ Now all test results are collected on QEMU. There may be some problems on real P
 | DebugLogTest                 | ✅ 1/1  | New!     |
 | ProcessDebugUtilsTest        | ✅ 1/1  | -        |
 | ProcessDebugTest             | ✅ 4/4  | -        |
+| ExceptionTest                | ⚠️ 42/48 | -        |
 | ExecutableTlsTest            | ✅ 12/12 | -        |
 | EventPairTest                | ✅ 8/8  | -        |
 | FifoTest                     | ✅ 9/9  | -        |
