@@ -14,5 +14,5 @@ Welcome to the zCore wiki!
 - [performance comparison](https://github.com/rcore-os/zCore/wiki/Status:-Microbenchmarks)
 - [status of syscall implementation](https://github.com/rcore-os/zCore/wiki/Status:-Syscalls)
 
-## Some plan
+## Some plans
 - [some planning projects](https://github.com/rcore-os/zCore/wiki/Plan)
