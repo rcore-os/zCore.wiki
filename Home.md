@@ -15,4 +15,4 @@ Welcome to the zCore wiki!
 - [status of syscall implementation](https://github.com/rcore-os/zCore/wiki/Status:-Syscalls)
 
 ## Some plans
-- [some planning projects](https://github.com/rcore-os/zCore/wiki/Plan)
+- [some planning projects](https://github.com/rcore-os/zCore/wiki/Plans)
