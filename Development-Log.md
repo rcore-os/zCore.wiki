@@ -1,3 +1,13 @@
+## 2021.02.22
+
+#### CY, WRJ
+2021春季学期计划：
+- 完善zcore tutorial（wrj, cx, xly， wyf, lfy, xsp，zyr等 每周讨论交流一次）
+- 尝试进一步实现异步（uring, async zcore, ixy nic drv）（lfy等）
+- 尝试比较简单把std放入zcore中 (zyr等)
+- 完成对riscv，arm等的porting (xly,cx,wyf等)
+- 完善对linxu, zircon syscall的支持
+
 ## 2020.05.04
 
 #### WRJ
