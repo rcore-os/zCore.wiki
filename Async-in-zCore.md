@@ -571,6 +571,22 @@ IO 核的运行可看做另一个进程，IO 核处理用户进程的 IO 请求�
 
 # 相关资料
 
+- [Asynchronous Programming in Rust](https://rust-lang.github.io/async-book/)，[Rust 异步编程](https://huangjj27.github.io/async-book/index.html) 
+- [Async/Await](https://os.phil-opp.com/async-await/)  ， [中文 ](https://zhuanlan.zhihu.com/p/344809217) 
+- [Tokio Tutorial](https://tokio.rs/tokio/tutorial)，[中文](https://github.com/dslchd/tokio-cn-doc)
+- [Async programming in Rust with async-std](https://book.async.rs/)，[async-std 中文文档](https://learnku.com/docs/rust-async-std/) 
+- [Actix Tutorial](https://actix.rs/docs/)， [中文](https://github.com/dslchd/actix-web3-CN-doc)
+- [The Node Experiment - Exploring Async Basics with Rust](https://cfsamson.github.io/book-exploring-async-basics/)
+- [Futures Explained in 200 Lines of Rust](https://cfsamson.github.io/books-futures-explained/introduction.html)，[200行代码讲透RUST FUTURES](https://stevenbai.top/rust/futures_explained_in_200_lines_of_rust/)
+- [A primer to Rust Async](https://omarabid.com/async-rust)，[Rust 异步入门](https://rustcc.cn/article%3Fid%3D0117ce5f-2c89-49bf-8b06-82bf66acf936)
+- [The Future With Futures](https://asquera.de/blog/2017-03-01/the-future-with-futures/)
+- [Rust's Journey to Async/await](https://www.infoq.com/presentations/rust-2019/) 
+- [Asynchronous Programming in Rust](https://www.section.io/engineering-education/asynchronous-programming-in-rust/)([Zack Jorquera](https://www.section.io/engineering-education/authors/zack-jorquera/))
+- [rust异步编程](https://www.rectcircle.cn/posts/rust%E5%BC%82%E6%AD%A5%E7%BC%96%E7%A8%8B/)
+- [Rust之异步入门](https://juejin.cn/post/6875948465055072263) 
+- [Epoll, Kqueue and IOCP Explained with Rust](https://cfsamsonbooks.gitbook.io/epoll-kqueue-iocp-explained/)
+- [Green Threads Explained in 200 Lines of Rust](https://cfsamson.gitbook.io/green-threads-explained-in-200-lines-of-rust/)
+
 ## io_uring
 
 * io_uring 文档：[https://kernel.dk/io_uring.pdf](https://kernel.dk/io_uring.pdf)
