@@ -1,4 +1,4 @@
-- [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#cy-wrj)
+- [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
 
 ## Some Plans
 - 是在一个IoT设备(如手表)上实现zcore
