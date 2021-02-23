@@ -1,3 +1,5 @@
+- [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#cy-wrj)
+
 ## Some Plans
 - 是在一个IoT设备(如手表)上实现zcore
 - 是在linux启动后host由zcore based hypervisor接手，linux运行到guest态
