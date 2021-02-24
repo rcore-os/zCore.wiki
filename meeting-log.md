@@ -1,5 +1,8 @@
 # 交流记录
 ## zcore2021春季第一次讨论会 
+- wrj介绍zcore的设计与实现
+- xly介绍porting zcore到risc-v 64(qemu)上的实现思路与进展
+
 ```
 陈渝 邀请您参加腾讯会议
 会议主题：zcore2021春季第一次讨论会
