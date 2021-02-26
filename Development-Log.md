@@ -9,6 +9,8 @@
 - 完善对linux, zircon syscall的支持
 - 进一步完善用户态的arch，在riscv/arm linux上，支持用户态的zcore。
 
+感兴趣一起开发的朋友欢迎与我们联系。
+
 ## 2020.05.04
 
 #### WRJ
