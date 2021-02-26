@@ -6,7 +6,8 @@
 - 尝试进一步实现异步（io-uring, async zcore, ixy nic drv）（lfy等）
 - 尝试比较简单把std放入zcore中 (zyr等)
 - 完成对riscv，arm等的porting (xly,cx,wyf等)
-- 完善对linxu, zircon syscall的支持
+- 完善对linux, zircon syscall的支持
+- 进一步完善用户态的arch，在riscv/arm linux上，支持用户态的zcore。
 
 ## 2020.05.04
 
