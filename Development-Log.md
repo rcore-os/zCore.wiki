@@ -2,12 +2,12 @@
 
 #### CY, WRJ
 2021春季学期计划：
-- 完善zcore tutorial（wrj, cx, xly， wyf, lfy, xsp，zyr等 每周讨论交流一次）
-- 尝试进一步实现异步（io-uring, async zcore, ixy nic drv）（lfy等）
-- 尝试比较简单把std放入zcore中 (zyr等)
-- 完成对riscv，arm等的porting (xly,cx,wyf等)
-- 完善对linux, zircon syscall的支持
-- 进一步完善用户态的arch，在riscv/arm linux上，支持用户态的zcore。
+- New OS BOOK! 完善zcore tutorial（wrj, cx, xly， wyf, lfy, xsp，zyr等 每周讨论交流一次）
+- ASYNC is future! 尝试进一步实现异步（io-uring, async zcore, ixy nic drv）（lfy等）
+- APP is just the part of OS! 尝试比较直接（没有syscall，直接对接OS）把std放入zcore中，这样OS的功能就能无限扩充，且还有安全性保证。 (zyr等)
+- zCore is in EVERY CPU! 完成对riscv，arm等的porting (xly,cx,wyf等)
+- zCore is Linux & Zircon! 完善对linux, zircon syscall的支持
+- zCore is APP! 进一步完善用户态的arch，在riscv/arm linux上，支持用户态的zcore。
 
 感兴趣一起开发的朋友欢迎与我们联系。
 
