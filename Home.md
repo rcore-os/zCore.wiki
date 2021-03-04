@@ -7,6 +7,8 @@ Welcome to the zCore wiki!
 
 ## [Development Log](https://github.com/rcore-os/zCore/wiki/Development-Log)
 
+## [Meeting Log](https://github.com/rcore-os/zCore/wiki/meeting-log)
+
 ## [How to contribute](https://github.com/rcore-os/zCore/wiki/Contribution)
 
 ## Status
