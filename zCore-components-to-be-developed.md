@@ -32,6 +32,7 @@ zCore for x86_64有基本的[Framebuffer](https://github.com/rcore-os/zCore/blob
 可以参考
 [smoltcp](https://github.com/smoltcp-rs/smoltcp)
 <br>
+[rCore支持的smoltcp](https://github.com/rcore-os/rCore/blob/master/kernel/src/net/test.rs) <br>
 目前在x86_64中有cx的可work版；
 
 ## 开发网卡驱动
