@@ -1,4 +1,4 @@
-# zCore components to be developed
+# zCore for RISCV components to be developed
 
 ## 完善POSIX syscalls
 一步步地支持：
@@ -14,6 +14,8 @@
 ## 图形支持：HDMI输出或MIPI-DSI+TP屏幕接口输出
 有视频媒体和音频媒体的输出；<br>
 可以看高清视频，也可以玩游戏！
+
+zCore for x86_64有基本的[Framebuffer](https://github.com/rcore-os/zCore/blob/9290158e47db3d811dbdf9e2e6dacfa6650c3d0c/kernel-hal-bare/src/arch/x86_64/mod.rs#L230)字符输出
 
 ## 支持Fat32文件系统
 能从**内置flash**中和从**外置SD**卡中，mount和umount文件系统；
