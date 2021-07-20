@@ -4,6 +4,7 @@
 一步步地支持：
 * 瑞士军刀BusyBox ;
 * 受欢迎的Python ;
+* 网络程序，如wpa_supplicant；
 * 编译器GCC、LLVM ;
 * 机器人控制系统[ROS](https://github.com/ros) ;
 <br>
@@ -26,7 +27,7 @@ zCore for x86_64有基本的[Framebuffer](https://github.com/rcore-os/zCore/blob
 
 [Fat32文件系统相关的信息](https://github.com/oscomp/testsuits-for-oskernel/blob/main/fat32-info.md)
 
-## 移植完备的TCP/IP协议栈
+## 移植较完备的TCP/IP协议栈
 
 可以参考
 [smoltcp](https://github.com/smoltcp-rs/smoltcp)
@@ -49,4 +50,7 @@ Rust网卡驱动参考实现：<br>
 
 ## 支持外拓GPIO、支持USB外设
 开发板连接各种各样的外设
+
+## 适配RISCV开发板
+如 平头哥的c906、c910
 
