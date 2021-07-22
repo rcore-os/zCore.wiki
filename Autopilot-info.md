@@ -23,6 +23,22 @@
 开发板 Pixhawk4 STM32 F7  
 <https://item.taobao.com/item.htm?id=569286312095>
 
+### PX4 树莓派4 支持
+
+树莓派4  
+https://docs.px4.io/master/zh/flight_controller/raspberry_pi_pilotpi.html
+
+
+## 地面控制站
+
+QGC  
+https://qgc.dev/
+
+QGC 地面站提供全功能的飞行控制与任务规划功能
+可用于各种各样的使用 MAVLink 的机型
+它主要的任务是让专业用户和开发者使用起来更方便
+所有的代码都是开源的
+
 ## 组织
 
 || 国家 | 网站 | github 地址 | 开源硬件 | 开源软件 | wiki | 购买地址 |
