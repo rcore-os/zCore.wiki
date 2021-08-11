@@ -5,7 +5,7 @@
 - [linux musl libc test中没有通过的测试用例](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)在baremetal 
  x86-64上测试通过
 
-- [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
+## [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
 
 ## Little Plans（2020提出）
 
