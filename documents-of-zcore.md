@@ -7,6 +7,10 @@
 ## Tech report
 * [Qinlin Pan: How to implement a syscall in zCore, 2020](files/impl_a_syscall_for_zcore.pdf)
 
+## 夏令营活动资料
+* [OS Tutorial Summer of Code 2020活动的资料汇总](https://github.com/rcore-os-infohub)
+  - [2020: rCore 到 zCore 的功能迁移组相关文档记录](https://github.com/yunwei37/zcore_migration_notes)
+
 ## Blog
 - [陈兴: A development of zCore sycall](https://github.com/GCYYfun/DailySchedule/blob/master/annals/2020/doc/blog/A_development_of_zCore_sycall.md)
 - [杰哥: 使用 Rust 实现 VirtIO 驱动](https://jia.je/programming/2019/01/29/virtio-drivers-implementation/)
