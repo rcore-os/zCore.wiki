@@ -10,8 +10,8 @@
 - (完成100%) 一个nic驱动(e1000)
 - (完成30%) 支持150个左右的linux syscall
 - (完成30%) 支持类似redis, nginx类似的典型linux应用
--（完成90%）把async机制实现在zcore kernel内部，实现高效的IO处理能力 
--（完成120%） 在risc-v cpu上，用rust重新实现类似uefi（c写的）opensbi（c写的）的rustsbi，以及对应的OS，发挥riscv的优势
--（完成60%）在zcore上写应用，控制四足机器狗
--（完成20%）用形式化的方法分析我们写的rust-based hypervisor的接口是否安全可靠（safety） 
--（完成10%）是在一个IoT设备(如手表)上实现zcore
+- （完成90%）把async机制实现在zcore kernel内部，实现高效的IO处理能力 
+- （完成120%） 在risc-v cpu上，用rust重新实现类似uefi（c写的）opensbi（c写的）的rustsbi，以及对应的OS，发挥riscv的优势
+- （完成60%）在zcore上写应用，控制四足机器狗
+- （完成20%）用形式化的方法分析我们写的rust-based hypervisor的接口是否安全可靠（safety）
+- （完成10%）是在一个IoT设备(如手表)上实现zcore
