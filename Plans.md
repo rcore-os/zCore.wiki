@@ -1,6 +1,6 @@
 - [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
 
-## Some Plans（2021）
+## Some Plans（2020提出）
 
 - (完成70%) 是在linux启动后host由zcore based hypervisor接手，linux运行到guest态
 - (完成70%) 扩展目前我们写的zcore，实现zircon的全部syscall，支持fuchsia应用和驱动（绝大部分在用户态） 
