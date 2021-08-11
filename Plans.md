@@ -4,6 +4,7 @@
 - 增加基于github CI/CD的linux libc test on baremetal riscv-64自动测试环境
 - [linux musl libc test中没有通过的测试用例](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)在baremetal 
  x86-64上测试通过
+- 在zCore中增加对浮点应用的支持
 
 ## [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
 
