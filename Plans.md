@@ -1,6 +1,11 @@
 - [2021春季学期计划](https://github.com/rcore-os/zCore/wiki/Development-Log#20210222)
 
-## Some Plans（2020提出）
+
+## Small Goals (2021 开源操作系统夏令营)
+- 增加基于github CI/CD的zircon core test 自动测试环境
+- 改进zCore, 让 [linux musl libc test中没有通过的测试用例](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)通过
+
+## Little Plans（2020提出）
 
 - (完成70%) 是在linux启动后host由zcore based hypervisor接手，linux运行到guest态
 - (完成70%) 扩展目前我们写的zcore，实现zircon的全部syscall，支持fuchsia应用和驱动（绝大部分在用户态） 
