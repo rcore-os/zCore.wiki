@@ -5,7 +5,7 @@
 - 增加基于github CI/CD的zircon core test on baremetal x86-64自动测试环境
 - 增加基于github CI/CD的zircon core test on baremetal riscv-64自动测试环境
 - 增加基于github CI/CD的linux libc test on baremetal riscv-64自动测试环境
-- 改进zCore, 让 [linux musl libc test中没有通过的测试用例](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)在baremetal 
+- [linux musl libc test中没有通过的测试用例](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)在baremetal 
  x86-64上测试通过
 
 ## Little Plans（2020提出）
