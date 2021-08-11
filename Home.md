@@ -18,5 +18,4 @@ Welcome to the zCore wiki!
 - [performance comparison](https://github.com/rcore-os/zCore/wiki/Status:-Microbenchmarks)
 - [status of syscall implementation](https://github.com/rcore-os/zCore/wiki/Status:-Syscalls)
 
-## Small Goals & Littile Plans
-- [some planning projects](https://github.com/rcore-os/zCore/wiki/Plans)
+## [Small Goals & Littile Plans](https://github.com/rcore-os/zCore/wiki/Plans)
