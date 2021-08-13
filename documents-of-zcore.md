@@ -26,5 +26,17 @@
 ## VMM
  - [Terenceli: A brief overview of cloud-hypervisor, a modern VMM](https://terenceli.github.io/%E6%8A%80%E6%9C%AF/2019/09/07/cloud-hypervisor)
 
+## ELF
+ - https://www.cnblogs.com/tanghuimin0713/p/3775706.html
+ - https://stevens.netmeister.org/631/elf.html
+ - https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md
+
+## Hareware
+### RISCV
+ - https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md#dynamic-table
+
+### x86-64
+
 ## others
-* [Overview of zCore in MindMap, 2020](https://gitmind.cn/app/doc/923537729)
+- [Overview of zCore in MindMap, 2020](https://gitmind.cn/app/doc/923537729)
+- [git submodule的一些坑](https://blog.devtang.com/2013/05/08/git-submodule-issues/)
