@@ -1,3 +1,29 @@
+## 基于基本测例来补充syscall功能和Fix Bug
+
+### 目前没有通过测试的基本测例
+- [barematal x86-64 libc-test apps](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)
+- [barematal riscv-64 libc-test apps](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail-rv64.txt)
+
+### 主要问题分析：
+#### 没有实现的syscall
+```
+mprotect
+futex
+brk
+tkill
+getrlimit
+socket
+membarrier
+get_robust_list
+```
+#### 对Out of Memroy的处理
+```
+panicked out of memory
+```
+#### 其他
+- pthread 系列的测例（pthread支持不够）
+- 浮点的上下文保存与恢复
+
 ## Small Goals (2021.08 开源操作系统夏令营第二阶段)
 - 增加基于github CI/CD的zircon core test on baremetal x86-64自动测试环境
 - 增加基于github CI/CD的zircon core test on baremetal riscv-64自动测试环境
