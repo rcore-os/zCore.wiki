@@ -32,8 +32,12 @@ panicked out of memory
 - smoltcp的异步化改进
 
 #### 其他
+- 支持图形
+- 支持TUI
 - pthread 系列的测例（pthread支持不够）
 - 浮点的上下文保存与恢复
+- 基于github CI的更全面和广泛的自动测试
+- 基于gitlab CI的更全面和广泛的自动测试
 
 ## Small Goals (2021.08 开源操作系统夏令营第二阶段)
 - 增加基于github CI/CD的zircon core test on baremetal x86-64自动测试环境
