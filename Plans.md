@@ -25,7 +25,7 @@ panicked out of memory
 #### 改进异步支持
 - 可学习和参考occlum的文件系统部分的优化来优化zCore文件系统的异步实现
   - [ 异步化OS：利用 async/await 带来 10 倍性能提升](https://rustmagazine.github.io/rust_magazine_2021/chapter_4/ant_async_os_opt.html)
-  - https://github.com/occlum/occlum
+  - https://github.com/occlum/ngo
 
 #### 网络支持
 - zCore支持 smoltcp 
