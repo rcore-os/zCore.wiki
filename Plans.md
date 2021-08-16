@@ -31,6 +31,9 @@ panicked out of memory
 - zCore支持 smoltcp 
 - smoltcp的异步化改进
 
+#### 驱动支持
+- 增加和完善 支持用户态驱动的zircon syscall，这样可以重用fuchsia driver.
+
 #### 其他
 - 支持图形
 - 支持TUI
