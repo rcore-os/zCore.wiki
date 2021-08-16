@@ -1,11 +1,12 @@
-## 基于基本测例来补充syscall功能和Fix Bug
+## 可以做的一些大或小事情
 
-### 目前没有通过测试的基本测例
+### 基于基本测例来补充syscall功能和Fix Bug
+#### 目前没有通过测试的基本测例
 - [barematal x86-64 libc-test apps](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail.txt)
 - [barematal riscv-64 libc-test apps](https://github.com/rcore-os/zCore/blob/master/scripts/linux/baremetal-test-fail-rv64.txt)
 
-### 主要问题分析：
-#### 没有实现的syscall
+#### 主要问题分析：
+##### 没有实现的syscall
 ```
 mprotect
 futex
@@ -25,6 +26,10 @@ panicked out of memory
 - 可学习和参考occlum的文件系统部分的优化来优化zCore文件系统的异步实现
   - [ 异步化OS：利用 async/await 带来 10 倍性能提升](https://rustmagazine.github.io/rust_magazine_2021/chapter_4/ant_async_os_opt.html)
   - https://github.com/occlum/occlum
+
+#### 网络支持
+- zCore支持 smoltcp 
+- smoltcp的异步化改进
 
 #### 其他
 - pthread 系列的测例（pthread支持不够）
