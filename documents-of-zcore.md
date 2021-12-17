@@ -1,11 +1,11 @@
 # Documents of zCore
 
 ## Thesis
-* [Renji Wang: Bachelor's thesis for rCore, 2019 ](files/wrj-thesis.pdf)
-* [Qinlin Pan: Bachelor's thesis for zCore, 2020](files/pql-thesis.pdf)
+* [Runji Wang: Bachelor's thesis for rCore, 2019 ](files/wrj-thesis.pdf)
+* [Qinglin Pan: Bachelor's thesis for zCore, 2020](files/pql-thesis.pdf)
 
 ## Tech report
-* [Qinlin Pan: How to implement a syscall in zCore, 2020](files/impl_a_syscall_for_zcore.pdf)
+* [Qinglin Pan: How to implement a syscall in zCore, 2020](files/impl_a_syscall_for_zcore.pdf)
 
 ## 夏令营活动资料
 * [OS Tutorial Summer of Code 2020活动的资料汇总](https://github.com/rcore-os-infohub)
