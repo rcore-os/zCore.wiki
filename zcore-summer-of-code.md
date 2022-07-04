@@ -84,9 +84,9 @@
 
 ## zCore 应用开发（周五晚 7:00）
 
-@肖络元
+@肖络元 XiaoLuoyuan
 
-[报告视频和开发材料](https://storage.openthos.com/d/7ee6e6faec4949f6b615/)
+[zCore Applications and Drivers 报告视频和开发材料](https://cloud.tsinghua.edu.cn/d/9e900b7d56d84a08ab45/)
 
 主要内容：
 
