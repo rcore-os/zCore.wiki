@@ -42,6 +42,7 @@ panicked out of memory
 - 基于github CI的更全面和广泛的自动测试
 - 基于gitlab CI的更全面和广泛的自动测试
 
+### [zCore components to be developed](https://github.com/rcore-os/zCore/wiki/zCore-components-to-be-developed)
 ## Small Goals (2021.08 开源操作系统夏令营第二阶段)
 - 增加基于github CI/CD的zircon core test on baremetal x86-64自动测试环境
 - 增加基于github CI/CD的zircon core test on baremetal riscv-64自动测试环境
